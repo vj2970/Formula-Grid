@@ -30,3 +30,4 @@ replay_pid*
 
 #Environment files
 *.env
+*.yml
